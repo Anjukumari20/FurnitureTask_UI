@@ -1,0 +1,23 @@
+.topRow {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 8px;
+}
+
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+  display: none;
+  
+}
+
+.heroCol {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (min-width: 1100px) {
+  .sidebar {
+    display: block;
+  }
+}

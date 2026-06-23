@@ -1,0 +1,259 @@
+.header {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+/* .inner {
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+ */
+
+ /* gpt code for inner */
+ .inner {
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  line-height: 1.1;
+}
+.logoMain {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: -0.3px;
+
+
+}
+.logoAccent {
+  color: var(--gold);
+}
+.logoSub {
+  font-size: 10.5px;
+  color: var(--text-muted);
+  letter-spacing: 0.3px;
+}
+
+.searchForm {
+  flex: 1;
+  display: flex;
+  align-items: stretch;
+  /*max-width: 620px;*/
+  /* gpt */
+  max-width: 750px;
+  margin: 0 30px;
+  /* gpt */
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-sm);
+  overflow: visible;
+  height: 42px;
+  position: relative;
+}
+
+.categorySelect {
+  position: relative;
+  border-right: 1px solid var(--border);
+  flex-shrink: 0;
+  
+  
+}
+
+.categoryBtn {
+  height: 100%;
+  padding: 0 12px;
+  background: #f8f9fb;
+  border: none;
+  font-size: 13px;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.categoryDropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+  width: 200px;
+  z-index: 60;
+  padding: 6px;
+  margin-top: 4px;
+}
+.categoryDropdown li {
+  padding: 9px 12px;
+  font-size: 13.5px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+.categoryDropdown li:hover {
+  background: var(--bg);
+  color: var(--navy);
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 14px;
+  font-size: 14px;
+  min-width: 0;
+}
+
+.searchBtn {
+  background: var(--navy);
+  color: #fff;
+  border: none;
+  width: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+.searchBtn:hover {
+  background: var(--navy-dark);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-shrink: 0;
+}
+
+.actionItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  background: none;
+  border: none;
+  white-space: nowrap;
+}
+.actionItem:hover {
+  color: var(--navy);
+}
+.actionItem span {
+  font-weight: 600;
+}
+
+.iconWrap {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: var(--gold);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  min-width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 3px;
+}
+
+.accountWrap {
+  position: relative;
+}
+
+.accountDropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  width: 180px;
+  padding: 8px;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+}
+.accountDropdown a,
+.accountDropdown button {
+  padding: 10px 12px;
+  font-size: 13.5px;
+  text-align: left;
+  border-radius: var(--radius-sm);
+  background: none;
+  border: none;
+  color: var(--text-primary);
+}
+.accountDropdown a:hover,
+.accountDropdown button:hover {
+  background: var(--bg);
+  color: var(--navy);
+}
+.logoutBtn {
+  color: var(--danger) !important;
+  border-top: 1px solid var(--border);
+  margin-top: 4px;
+  padding-top: 12px !important;
+}
+
+.mobileToggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--navy);
+}
+
+.mobileMenu {
+  display: none;
+  flex-direction: column;
+  padding: 12px 24px 20px;
+  border-top: 1px solid var(--border);
+  background: #fff;
+}
+.mobileMenu a {
+  padding: 12px 0;
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--border);
+}
+
+@media (max-width: 900px) {
+  .searchForm {
+    display: none;
+  }
+  .actions > .actionItem:not(:last-child) {
+    display: none;
+  }
+  .mobileToggle {
+    display: flex;
+  }
+  .mobileMenu.open,
+  .mobileMenu {
+    display: flex;
+  }
+}
+
+@media (min-width: 901px) {
+  .mobileMenu {
+    display: none !important;
+  }
+}

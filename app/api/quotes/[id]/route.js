@@ -1,0 +1,30 @@
+import { NextResponse } from "next/server";
+import { connectDB } from "@/lib/mongodb";
+import Quote from "@/models/Quote";
+import { getUserFromRequest } from "@/lib/auth";
+
+export async function GET(request, { params }) {
+  try {
+    const decoded = getUserFromRequest(request);
+    if (!decoded) {
+      return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
+    }
+
+    await connectDB();
+    const { id } = await params;
+
+    const quote = await Quote.findById(id);
+    if (!quote) {
+      return NextResponse.json({ message: "Quote not found" }, { status: 404 });
+    }
+
+    if (quote.user?.toString() !== decoded.id && decoded.role !== "admin") {
+      return NextResponse.json({ message: "Unauthorized" }, { status: 403 });
+    }
+
+    return NextResponse.json({ quote });
+  } catch (err) {
+    console.error("Get quote error:", err);
+    return NextResponse.json({ message: "Failed to fetch quote" }, { status: 500 });
+  }
+}

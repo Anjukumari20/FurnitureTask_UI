@@ -1,0 +1,116 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.name {
+  font-size: 24px;
+  margin-top: 4px;
+}
+
+.meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 4px 0;
+}
+.price {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.desc {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 6px 0;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  background: var(--bg);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  margin: 8px 0;
+}
+.infoGrid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.infoLabel {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.infoValue {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.qtyRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.qtyControl {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  width: fit-content;
+}
+.qtyControl button {
+  width: 36px;
+  height: 38px;
+  border: none;
+  background: var(--bg);
+  font-size: 16px;
+  font-weight: 600;
+}
+.qtyControl input {
+  width: 56px;
+  height: 38px;
+  border: none;
+  border-left: 1px solid var(--border-dark);
+  border-right: 1px solid var(--border-dark);
+  text-align: center;
+  outline: none;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+.actions .btn {
+  flex: 1;
+}
+.wishBtn {
+  flex: 0 0 48px !important;
+}
+
+.rfqLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--gold-dark);
+  font-weight: 600;
+  font-size: 13.5px;
+  margin-top: 10px;
+}
