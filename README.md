@@ -3,11 +3,6 @@
 A full-stack e-commerce website built with **Next.js (App Router)**, **plain global CSS**
 (no Tailwind), and **MongoDB**. Built from the FurniBiz BRD + homepage mockup.
 
-> **⚠️ Progress checkpoint**: This zip contains everything built so far — homepage, shop/catalog,
-> product detail, cart, wishlist, checkout (Razorpay + COD), auth (login/register), and the
-> account dashboard. The **Admin Panel** (product/order/quote management) is being built next
-> and will come in a follow-up zip. Everything below already works end-to-end.
-
 ---
 
 ## 1. What's included right now
